@@ -12,7 +12,7 @@ require (
 	github.com/pkg/sftp v1.13.11
 	github.com/rivo/tview v0.42.0
 	github.com/spf13/cobra v1.10.2
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 	go.uber.org/zap v1.28.0
 	golang.org/x/crypto v0.54.0
 )
